@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"mr_enchants_plus","version":"2.1","name":"Enchants Plus","description":"Adds 20 vanilla styled enchantments and 5 new curses!","authors":["o-Peepo"],"contact":{"homepage":"https://modrinth.com/datapack/enchants-plus"},"license":"LicenseRef-All-Rights-Reserved","icon":"enchants-plus_pack.png","environment":"*","depends":{"fabric-resource-loader-v0":"*"}}

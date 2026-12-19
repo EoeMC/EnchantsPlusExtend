@@ -1,0 +1,85 @@
+{
+  "enchantment.enchantsplus.swift_strike": "迅捷打击",
+  "enchantment.enchantsplus.swift_strike.desc": "每级增加12.5%%攻击速度",
+  
+  "enchantment.enchantsplus.ice_aspect": "冰霜附加",
+  "enchantment.enchantsplus.ice_aspect.desc": "攻击有概率冻结敌人3秒 与火焰附加冲突",
+  
+  "enchantment.enchantsplus.outreach": "延展",
+  "enchantment.enchantsplus.outreach.desc": "增加攻击距离 与迅捷打击冲突",
+  
+  "enchantment.enchantsplus.toxic": "剧毒",
+  "enchantment.enchantsplus.toxic.desc": "箭矢命中使目标中毒11秒 亡灵生物免疫",
+  
+  "enchantment.enchantsplus.breeze_burst": "风弹",
+  "enchantment.enchantsplus.breeze_burst.desc": "箭矢击中方块时产生风弹效果",
+  
+  "enchantment.enchantsplus.precision": "精准",
+  "enchantment.enchantsplus.precision.desc": "减少弹道下坠 提高射击准度",
+  
+  "enchantment.enchantsplus.gluttony": "暴食",
+  "enchantment.enchantsplus.gluttony.desc": "挖掘或击杀的掉落物直接进入背包III级连经验也直接吸收",
+  
+  "enchantment.enchantsplus.crabs_touch": "蟹之触",
+  "enchantment.enchantsplus.crabs_touch.desc": "增加方块交互距离 最高可达7.5格",
+  
+  "enchantment.enchantsplus.pyrolysis": "热解",
+  "enchantment.enchantsplus.pyrolysis.desc": "挖掘方块时自动烧炼与时运、精准采集冲突",
+  
+  "enchantment.enchantsplus.harvest": "收割",
+  "enchantment.enchantsplus.harvest.desc": "破坏作物时自动补种",
+  
+  "enchantment.enchantsplus.websnare": "缠绕",
+  "enchantment.enchantsplus.websnare.desc": "命中时有概率在目标脚下生成蜘蛛网与火焰附加、冰霜附加冲突",
+  
+  "enchantment.enchantsplus.vitality": "活力",
+  "enchantment.enchantsplus.vitality.desc": "每级增加2点最大生命值",
+  
+  "enchantment.enchantsplus.retrieval": "回收",
+  "enchantment.enchantsplus.retrieval.desc": "有概率将射向你的箭矢直接收入背包",
+  
+  "enchantment.enchantsplus.kinetic_protection": "动能保护",
+  "enchantment.enchantsplus.kinetic_protection.desc": "减免鞘翅飞行的动能伤害",
+  
+  "enchantment.enchantsplus.luminosity": "发光",
+  "enchantment.enchantsplus.luminosity.desc": "使自身发光 提供动态光源",
+  
+  "enchantment.enchantsplus.stride": "跨步",
+  "enchantment.enchantsplus.stride.desc": "无需跳跃即可跨上整格方块",
+
+  "enchantment.enchantsplus.scorch_walker": "熔岩行者",
+  "enchantment.enchantsplus.scorch_walker.desc": "在岩浆上如履平地",
+
+  "enchantment.enchantsplus.exclusive_frost_walker": "极寒行者",
+  "enchantment.enchantsplus.exclusive_frost_walker.desc": "在岩浆上生成黑曜石",
+    
+  "enchantment.enchantsplus.ice_aspect_pro": "极寒附加",
+  "enchantment.enchantsplus.ice_aspect_pro.desc": "攻击冻结敌人3秒 支持弓弩 与火焰附加冲突",
+
+  "enchantment.enchantsplus.kickback": "击退",
+  "enchantment.enchantsplus.kickback.desc": "攻击盾牌的敌人会被击退",
+  
+  "enchantment.enchantsplus.graviole": "反重力",
+  "enchantment.enchantsplus.graviole.desc": "抵抗重力 延长鞘翅飞行时间",
+  
+  "enchantment.enchantsplus.skyguard": "空卫",
+  "enchantment.enchantsplus.skyguard.desc": "鞘翅专属的保护附魔",
+  
+  "enchantment.enchantsplus.breaking_curse": "破损诅咒",
+  "enchantment.enchantsplus.breaking_curse.desc": "耐久消耗速度变为4倍",
+  
+  "enchantment.enchantsplus.clumsiness_curse": "笨拙诅咒",
+  "enchantment.enchantsplus.clumsiness_curse.desc": "攻击或挖掘时有概率掉落手中物品",
+  
+  "enchantment.enchantsplus.double_edge_curse": "双刃诅咒",
+  "enchantment.enchantsplus.double_edge_curse.desc": "攻击时有40%%概率伤害自己",
+  
+  "enchantment.enchantsplus.displacement_curse": "位移诅咒",
+  "enchantment.enchantsplus.displacement_curse.desc": "攻击目标时 有概率将其传送到你身后",
+  
+  "enchantment.enchantsplus.illagers_bane": "灾厄杀手",
+  "enchantment.enchantsplus.illagers_bane.desc": "对灾厄村民、劫掠兽、恼鬼和女巫造成额外伤害",
+  
+  "enchantment.enchantsplus.compassion_curse": "慈悲诅咒",
+  "enchantment.enchantsplus.compassion_curse.desc": "攻击时有50%%概率给目标回复生命值"
+}
